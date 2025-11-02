@@ -55,7 +55,7 @@ This project analyzes customer churn data for a telecom company using **Microsof
 ###  Files in this Repository
 - `Telecom_Churn_Analysis.xlsx` — Full Excel workbook with pivot tables and dashboard  
 - `README.md` — Project summary and findings  
-- `Telco-Customer-Churn.csv` — Dataset  
+- `Churn_Report.pdf` — Detailed written report (optional upload)  
 
 ---
 
