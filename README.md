@@ -54,8 +54,7 @@ This project analyzes customer churn data for a telecom company using **Microsof
 
 ###  Files in this Repository
 - `Telecom_Churn_Analysis.xlsx` — Full Excel workbook with pivot tables and dashboard  
-- `README.md` — Project summary and findings  
-- `Churn_Report.pdf` — Detailed written report (optional upload)  
+- `README.md` — Project summary and findings   
 
 ---
 
@@ -67,3 +66,4 @@ kaburuleah035@gmail.com
 ---
 
 > “Data tells a story — churn analysis helps you rewrite it toward customer loyalty.”
+
